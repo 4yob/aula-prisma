@@ -37,7 +37,7 @@ class MovieController {
 
       return res.status(201).json({
         message: "Filme criado com sucesso!",
-        newGame,
+        newMovie,
       });
     } catch (error) {
       console.error("Erro ao criar novo filme", error);
